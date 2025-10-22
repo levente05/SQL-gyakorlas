@@ -1,0 +1,2 @@
+# SQL gyakorlas
+SQL lekerdezesek
